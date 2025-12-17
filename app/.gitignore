@@ -1,0 +1,26 @@
+# Android Studio
+*.iml
+.gradle
+/local.properties
+/.idea/
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Keystore files
+*.jks
+*.keystore
+
+# Kotlin / Java
+*.class
+
+# NDK
+obj/
